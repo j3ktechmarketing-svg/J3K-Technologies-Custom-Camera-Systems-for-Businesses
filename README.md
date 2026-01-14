@@ -52,8 +52,8 @@ Protecting residential properties and multi-tenant buildings requires flexible, 
   - Motion detection and alert systems  
   - Integration with smart home technology  
 
-- **[Video Surveillance for Multi-Tenant Buildings](https://www.j3ktech.com/location/alpharetta/video-surveillance-services-near-me-in-alpharetta/)**  
-  Our team offers tailored solutions for multi-tenant buildings, ensuring both tenant safety and property security. Key benefits include:  
+- **Video Surveillance for Multi-Tenant Buildings**  
+  Our team offers tailored solutions for multi-tenant buildings, ensuring both tenant safety and property security. You can learn more about our [video surveillance for multi-tenant buildings](https://www.j3ktech.com/location/alpharetta/video-surveillance-services-near-me-in-alpharetta/) services in Alpharetta. Key benefits include:  
   - Centralized access for building managers  
   - Secure monitoring of common areas, lobbies, and parking  
   - Scalable systems suitable for growing properties  
@@ -84,8 +84,8 @@ For businesses looking to implement a complete video surveillance strategy, J3K 
 
 Modern security systems benefit from AI and smart technology. J3K Technologies integrates intelligent monitoring features for enhanced protection:  
 
-- **[Video Surveillance with AI Monitoring](https://www.j3ktech.com/location/marietta/video-surveillance-services-near-me-in-marietta/)**  
-  Utilize artificial intelligence to identify threats, detect anomalies, and generate alerts in real time. Features include:  
+- **Video Surveillance with AI Monitoring**  
+  Utilize artificial intelligence to identify threats, detect anomalies, and generate alerts in real time. Our [video surveillance with AI monitoring](https://www.j3ktech.com/location/marietta/video-surveillance-services-near-me-in-marietta/) solutions in Marietta are designed to improve response times and operational efficiency. Features include:  
   - Real-time threat detection and alerts  
   - Automated analytics for foot traffic, object detection, and security events  
   - Seamless integration with cloud-based and on-premises systems  
